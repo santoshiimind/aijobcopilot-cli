@@ -1,0 +1,15 @@
+{
+  "name": "aijobcopilot-cli",
+  "description": "Job hunting from Claude Code, over aijobcopilot.in",
+  "owner": {
+    "name": "santoshiimind",
+    "url": "https://github.com/santoshiimind"
+  },
+  "plugins": [
+    {
+      "name": "aijobcopilot",
+      "source": "./",
+      "description": "Task-shaped agent skills over the aijobcopilot.in CLI — job search, application tracking, market fit, CV tailoring and mail triage — plus the /job-search, /market-fit, /tailor-cv, /track-applications and /triage-inbox commands. Machine-readable --json throughout."
+    }
+  ]
+}

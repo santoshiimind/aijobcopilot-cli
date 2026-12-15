@@ -1,0 +1,13 @@
+{
+  "name": "aijobcopilot",
+  "version": "0.2.0",
+  "description": "Search, filter, measure your skills against, and apply to IT jobs from the terminal via the aijobcopilot.in CLI. Ships task-shaped agent skills and the /job-search, /market-fit, /tailor-cv, /track-applications and /triage-inbox commands.",
+  "author": {
+    "name": "santoshiimind",
+    "url": "https://github.com/santoshiimind"
+  },
+  "homepage": "https://aijobcopilot.in/cli",
+  "repository": "https://github.com/santoshiimind/aijobcopilot-cli",
+  "license": "MIT",
+  "keywords": ["jobs", "ats", "cli", "aijobcopilot", "job-search"]
+}

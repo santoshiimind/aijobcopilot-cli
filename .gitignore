@@ -1,0 +1,8 @@
+# Built binaries
+/aijobcopilot
+/bin/
+/dist/
+*.exe
+
+# Git worktrees for isolated feature development.
+/.worktrees/
